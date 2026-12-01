@@ -38,6 +38,7 @@ registers:
     type: U16
     access: Write
     minValue: 2
+    defaultValue: 500
     description: The time the buzzer will stay on (sensitive to multiples of 2).
   TopLedDuration:
     << : *notificationduration
@@ -53,12 +54,14 @@ registers:
     access: Write
     minValue: 200
     maxValue: 15000
+    defaultValue: 1000
     description: The frequency of the buzzer notification.
   TopLedPeriod: &notificationblinkperiod
     address: 41
     type: U16
     access: Write
     minValue: 2
+    defaultValue: 100
     description: The blink period of the top LED notification (sensitive to multiples of 2).
   BottomLedPeriod:
     << : *notificationblinkperiod
